@@ -32,7 +32,7 @@
                     label: 'V4.1 [Beta]',
                     version: 'V4.1',
                     tag: 'Beta',
-                    url: 'https://pixeldrain.com/u/SzV3xrGS',
+                    url: 'https://drive.google.com/file/d/13zMFxdqqbrMyrRdoPSn1qKrh-Np9doat/view?usp=sharing',
                     info: 'Early-access',
                     base: 'One UI 9',
                     android: 'Android 17',
